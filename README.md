@@ -122,7 +122,7 @@ proxy.stop();
 
 ## Project Status
 
-**Version:** 1.0.4
+**Version:** 2.0.0
 
 **Status:** Early development.
 
